@@ -1,0 +1,41 @@
+openalex_id,doi,title,year,authors
+https://openalex.org/W1607904336,https://doi.org/10.4324/9780203114964-25,Introduction to fluid mechanics,2013,Mike Tooley; Lloyd Dingle
+https://openalex.org/W2042419012,https://doi.org/10.1002/9781119975465,An Introduction to Fire Dynamics,2011,Dougal Drysdale
+https://openalex.org/W1573170686,https://doi.org/10.1071/wf04044,Coherent vortical structures in numerical simulations of buoyant plumes from wildland fires,2005,Philip Cunningham; Scott L. Goodrick; M. Yousuff Hussaini; Rodman Linn
+https://openalex.org/W1561894209,https://doi.org/10.1071/wf03043,Description of a coupled atmosphere–fire model,2004,Terry L. Clark; Janice L. Coen; Don J. Latham
+https://openalex.org/W1971208418,https://doi.org/10.1029/2002jd003340,"Numerical simulations of grassland fires in the Northern Territory, Australia: A new subgrid‐scale fire parameterization",2003,Terry L. Clark; Morwenna Griffiths; Michael John Reeder; Don J. Latham
+https://openalex.org/W2099722563,https://doi.org/10.1071/wf02007,Studying wildfire behavior using FIRETEC,2002,Rodman Linn; Jon Reisner; Jonah J. Colman; J. Winterkamp
+https://openalex.org/W1991125016,https://doi.org/10.1016/s0010-2180(01)00302-9,Modeling of fire spread through a forest fuel bed using a multiphase formulation,2001,Dominique Morvan; Jean‐Luc Dupuy
+https://openalex.org/W28267489,https://doi.org/10.1023/a:1012394904021,Heat and Mass Transfer and Modeling and Prediction of Environmental Catastrophes,2001,А. М. Гришин
+https://openalex.org/W118293061,https://doi.org/10.1023/a:1012347020859,Conjugate Problems of Heat and Mass Exchange and the Physicomathematical Theory of Forest Fires,2001,А. М. Гришин
+https://openalex.org/W2059564548,https://doi.org/10.1063/1.870426,Firespread through fuel beds: Modeling of wind-aided fires and induced hydrodynamics,2000,Bernard Porterie; Dominique Morvan; Jean Claude Loraud; M. Larini
+https://openalex.org/W2031427874,https://doi.org/10.1071/wf00006,Fire spread through a porous forest fuel bed: a radiative and convective model including fire-induced flow effects,2000,Jean‐Luc Dupuy; M. Larini
+https://openalex.org/W2995600216,,Coupled atmosphere-fire model dynamics of a fireline crossing a hill,2000,Janice L. Coen
+https://openalex.org/W2014613021,https://doi.org/10.1175/1520-0493(2001)129<3683:cafmet>2.0.co;2,Coupled Atmospheric–Fire Modeling Employing the Method of Averages,2000,Jon Reisner; Shannon Wynne; Len G. Margolin; Rodman Linn
+https://openalex.org/W119820749,https://doi.org/10.1071/wf00001,A numerical study of buoyant plumes in cross-flow conditions,2000,Bernard Porterie; Jean Claude Loraud; Dominique Morvan; M. Larini
+https://openalex.org/W2049312508,https://doi.org/10.1080/00102209808935753,Rate of Spread of Free-Burning Fires in Woody Fuels in a Wind Tunnel,1998,WR Catchpole; Edward Arthur Catchpole; Bret W. Butler; Richard C. Rothermel; Gary A. Morris; Don J. Latham
+https://openalex.org/W1990049406,https://doi.org/10.1071/wf9980001,Prediction of Fire Spread in Grasslands,1998,N. Phillip Cheney; JS Gould; WR Catchpole
+https://openalex.org/W1531419578,https://doi.org/10.2737/rmrs-rp-4,FARSITE: Fire Area Simulator-model development and evaluation,1998,Mark A. Finney
+https://openalex.org/W2041292617,https://doi.org/10.1088/1364-7830/2/4/004,A radiative transport model for large-eddy fire simulations,1998,Howard R. Baum; William Mell
+https://openalex.org/W2020672229,https://doi.org/10.1016/s0017-9310(97)00173-7,A multiphase formulation for fire propagation in heterogeneous combustible media,1998,M. Larini; F. Giroud; Bernard Porterie; Jean Claude Loraud
+https://openalex.org/W1575431987,https://doi.org/10.2172/505313,A transport model for prediction of wildfire behavior,1997,R Linn
+https://openalex.org/W2176221034,https://doi.org/10.1175/1520-0450(1996)035<0875:acamcf>2.0.co;2,A Coupled Atmosphere–Fire Model: Convective Feedback on Fire-Line Dynamics,1996,Terry L. Clark; Mary Ann Jenkins; Janice L. Coen; David R. Packham
+https://openalex.org/W2131363206,https://doi.org/10.1071/wf9960177,A Coupled Atmosphere-Fire Model: Role of the Convective Froude Number and Dynamic Fingering at the Fireline,1996,TL Clark; MA Jenkins; Janice L. Coen; David R. Packham
+https://openalex.org/W2056598109,https://doi.org/10.1071/wf9950237,Fire Growth in Grassland Fuels,1995,N. Phillip Cheney; JS Gould
+https://openalex.org/W2041183160,https://doi.org/10.1071/wf9930031,"The Influence of Fuel, Weather and Fire Shape Variables on Fire-Spread in Grasslands",1993,N. Phillip Cheney; JS Gould; WR Catchpole
+https://openalex.org/W2054105062,https://doi.org/10.1071/wf9930193,The Speed of a Fire Front and Its Dependence on Wind-Speed,1992,Tom Beer
+https://openalex.org/W2010965449,https://doi.org/10.1071/wf9920055,Simulations of Horizontal Roll Vortex Development Above Lines of Extreme Surface Heating,1992,WE Heilman; J.D. Fast
+https://openalex.org/W1984258404,https://doi.org/10.1080/00102209108924077,Wind-Aided Firespread across Arrays of Discrete Fuel Elements. I. Theory,1991,George F. Carrier; Francis E. Fendell; M. F. wolff
+https://openalex.org/W2061003010,https://doi.org/10.1080/00102209108951731,Wind-Aided Firespread Across Arrays of Discrete Fuel Elements. II. Experiment,1991,M. F. WOLFF; George F. Carrier; Francis E. Fendell
+https://openalex.org/W2109039041,https://doi.org/10.1007/bf00183958,The interaction of wind and fire,1991,Tom Beer
+https://openalex.org/W2804210914,https://doi.org/10.2737/se-rp-273,1988 Revisions to the 1978 National Fire-Danger Rating System,1988,Robert E. Burgan
+https://openalex.org/W2112996720,https://doi.org/10.1080/00102208608923884,Predicted and Observed Rates of Spread of Crown Fires in Immature Jack Pine,1986,Frank A. Albini; B. J. Stocks
+https://openalex.org/W1565979434,https://doi.org/10.1016/0010-2180(86)90037-4,An introduction to fire dynamics,1986,G. M. Faeth
+https://openalex.org/W1483256560,,Fundamentals of Heat and Mass Transfer,1985,Frank P. Incropera
+https://openalex.org/W2174685124,https://doi.org/10.1175/1520-0493(1984)112<0826:tporfn>2.0.co;2,The Parameterization of Radiation for Numerical Weather Prediction and Climate Models,1984,Graeme L. Stephens
+https://openalex.org/W2338265616,https://doi.org/10.5962/bhl.title.69035,Predicting wind-driven wild land fire size and shape /,1983,"Hal E. Anderson; Intermountain Forest and Range Experiment Station (Ogden, Utah)"
+https://openalex.org/W2170611232,https://doi.org/10.2737/int-gtr-122,Aids to determining fuel models for estimating fire behavior,1982,Hal E. Anderson
+https://openalex.org/W2075714293,https://doi.org/10.1139/x77-045,Behavior of experimental grass fires vs. predictions based on Rothermel's fire model,1977,Richard J. Sneeuwjagt; William H. Frandsen
+https://openalex.org/W37217007,https://doi.org/10.2737/int-rp-115,A mathematical model for predicting fire spread in wildland fuels,1972,Richard C. Rothermel
+https://openalex.org/W2586544278,https://doi.org/10.1017/s002555720024415x,Introduction to Fluid Mechanics,1966,Henry Keith Moffatt; E. B. McLeod Jr.
+https://openalex.org/W2784209681,,Analysis of Fire Spread in Light Forest Fuels,1946,Wallace L. Fons
